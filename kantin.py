@@ -1,9 +1,6 @@
 # Sumber: disusun sendiri, berangkat dari jawaban Claude Sonnet 5.6 untuk prompt Langkah 2.
-# Perubahan: porsi dan harga dipisah ke variabel, menu tertinggi dicari di perulangan yang sama, encoding utf-8
-# ISI SENDIRI: ketik program versi akhir di bawah
-%%writefile kantin.py
-# Sumber: disusun sendiri, berangkat dari jawaban Claude Sonnet 5.6 untuk prompt Langkah 2.
 # Perubahan: porsi dan harga dipisah ke variabel, menu tertinggi dicari di perulangan yang sama, encoding utf-8.
+# ISI SENDIRI: ketik program versi akhir di bawah
 import csv
 import json
 

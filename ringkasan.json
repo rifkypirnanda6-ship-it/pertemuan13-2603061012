@@ -1,0 +1,36 @@
+{
+  "jumlah_menu": 5,
+  "total_pendapatan": 2630000,
+  "menu_tertinggi": {
+    "kode": "K02",
+    "menu": "Mi Ayam, Bakso",
+    "pendapatan": 648000
+  },
+  "rincian": [
+    {
+      "kode": "K01",
+      "menu": "Nasi Goreng",
+      "pendapatan": 630000
+    },
+    {
+      "kode": "K02",
+      "menu": "Mi Ayam, Bakso",
+      "pendapatan": 648000
+    },
+    {
+      "kode": "K03",
+      "menu": "Es Teh – Jumbo",
+      "pendapatan": 600000
+    },
+    {
+      "kode": "K04",
+      "menu": "Bubur Pedas, Telur Asin",
+      "pendapatan": 560000
+    },
+    {
+      "kode": "K05",
+      "menu": "Choi Pan",
+      "pendapatan": 192000
+    }
+  ]
+}
